@@ -55,7 +55,7 @@ export default function LandingPage() {
 
   <div id="hero" data-section="hero">
       <HeroOverlay
-      title="Alta Tecnologia em Mecânica Automotiva para Veículos Nacionais e Importados."
+      title="Performance e Confiança: Mecânica Automotiva de Alta Tecnologia para Seu Veículo"
       description="A precisão de um diagnóstico de concessionária com a agilidade e o preço justo que você procura. Traga seu veículo na oficina de referência no Centro de Palhoça."
       tag="*Atendimento imediato via WhatsApp"
       buttons={[
